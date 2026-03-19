@@ -1,0 +1,2 @@
+# Script-copiloto-opeIA
+Scri
